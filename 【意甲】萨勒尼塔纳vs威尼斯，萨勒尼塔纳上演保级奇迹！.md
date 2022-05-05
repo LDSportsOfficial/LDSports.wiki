@@ -4,7 +4,7 @@
 
 【意甲】萨勒尼塔纳vs威尼斯，萨勒尼塔纳上演保级奇迹！
 
-![](https://qph.fs.quoracdn.net/main-qimg-2943e2aad54d1bf7fa81e20ee19665c2)
+![](https://images.plurk.com/5Qtztkhaz56ItaRX6fskrG.gif)
 
 世界杯指定平台—乐动体育官方网站 ： TP96.VIP
 
