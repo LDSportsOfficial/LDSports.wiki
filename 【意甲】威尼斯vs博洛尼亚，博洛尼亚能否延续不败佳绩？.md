@@ -4,7 +4,7 @@
 
 【意甲】威尼斯vs博洛尼亚，博洛尼亚能否延续不败佳绩？
 
-![](https://qph.fs.quoracdn.net/main-qimg-15f8f553b5f9b078ae9e00061e1970b2)
+![](https://images.plurk.com/2b7pOdXe5QsufipUpgr9mv.gif)
 
 世界杯指定平台—乐动体育官方网站 ： TP96.VIP
 
