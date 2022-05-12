@@ -2,7 +2,7 @@
 
 【韩K联】蔚山现代 VS 仁川联队
 
-![](https://images.plurk.com/2WTRgtei4SKziUQ2bTqXmi.gif)
+![](https://images.plurk.com/1sEBCSYRktF1PgMmxpBlib.gif)
 
 世界杯指定平台—乐动体育官方网站 ： TP96.VIP
 
