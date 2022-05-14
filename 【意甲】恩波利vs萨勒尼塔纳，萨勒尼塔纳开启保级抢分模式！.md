@@ -4,7 +4,7 @@
 
 【意甲】恩波利vs萨勒尼塔纳，萨勒尼塔纳开启保级抢分模式！
 
-![](https://pubpod.alqualonde.org/uploads/images/0b76f2af35bcfd44a208.gif)
+![](https://images.plurk.com/3kNzzPX3dh3eSDpN0HaAub.gif )
 
 世界杯指定平台—乐动体育官方网站 ： TP96.VIP
 
