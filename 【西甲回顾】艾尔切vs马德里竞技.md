@@ -2,7 +2,7 @@
 
 【西甲回顾】艾尔切vs马德里竞技 
 
-![](https://images.plurk.com/1r8H1EO5i8nE1BmPOOwk4f.gif)
+![](https://images.plurk.com/2S5jzDxwhdPbOSxgHixCU9.gif)
 
 世界杯指定平台—乐动体育官方网站 ： TP96.VIP
 
